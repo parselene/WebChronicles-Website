@@ -1,0 +1,91 @@
+h1 {
+    font-size: 35px;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 3%;
+}
+
+.chapters {
+    display: flex;
+    align-items: center; 
+    justify-content: center; 
+    flex-direction: column; 
+}
+
+.chapter-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10%;
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 3%;
+}
+
+.chapter-item a.title {
+    border: 2px solid #5b4636;
+    border-radius: 7px;
+    padding: 2%;
+    display: block;
+    width: 70%;
+    text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-sizing: border-box;
+}
+
+.chapter-list a:link {
+    color: #5b4636; 
+    text-decoration: none;
+}
+
+.chapter-list a:visited {
+    color: #9d7f69;
+    border: solid 2px #9d7f69;
+    text-decoration: none;
+}
+
+.chapter-list a.download {
+    font-size: 17px;
+    color: #5b4636; 
+    text-decoration: none;
+    width: 20%;
+    text-align: center;
+    display: inline-block;
+}
+
+.backbttn{
+    text-decoration: none;
+    color: #5b4636;
+    font-size: 25px;
+    margin: 2% 0 2% 3%;
+}
+
+.title:hover {
+    background-color: #c8b1a0;
+}
+
+
+/************************** Responsive **************************/
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 23px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .chapter-item a.title {
+        width: 65%;
+        font-size: 17px;
+    }
+
+    .chapter-list a.download {
+        font-size: 14px;
+        width: 25%;
+    }
+}

@@ -1,0 +1,9 @@
+/* Hosting imported fonts */
+@font-face {
+    font-family: 'Poppins';
+    src: url('../fonts/poppins.ttf') format('truetype'); 
+}
+@font-face {
+    font-family: 'Poppins_Bold';
+    src: url('../fonts/poppins_bold.ttf') format('truetype'); 
+}

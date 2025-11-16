@@ -1,0 +1,391 @@
+.page1 {
+  width: 100%;
+  height: 97vh;
+  border: 1px solid #eee8d2;
+  background-color: #fffbf0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins';
+}
+
+/*************************************************** Navbar Styles ***********************************************/
+.navbar {
+  height: 50px;
+  background-color: #eee8d2;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row; 
+}
+
+.navbarContainer1 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 50%;
+  border-bottom: 2px solid #eee8d2;
+}
+
+.navbarContainer2 {
+  width: 50%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-direction: row;
+  padding-right: 3%;
+}
+
+img {
+  margin: 0;
+  width: 55px;
+  height: 100%;
+}
+
+.admindb {
+  color: #5b4636;
+  font-size: 1.3rem;
+  margin-left: 3%;
+  font-weight: bold;
+}
+
+.navLinks {
+  list-style: none;
+  transition: transform 0.3s ease-in-out;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row; 
+  margin-right: 40px;
+}
+
+.navLinks li {
+  margin-left: 20px;
+}
+
+.navLinks a {
+  color: #5b4636;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.navLinks a:hover {
+  color: #fffbf0;
+}
+
+.navLinks a:active {
+  color: #fffbf0;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 25px;
+  background-color: #5b4636;
+  margin: 4px;
+  transition: 0.4s;
+}
+
+/*************************************** Chapter Management ****************************************/
+.rectangle {
+  width: 100%;
+  height: 33.5rem;
+  background-color: #c8b1a0;
+  margin-top: 4%;
+  border-top-right-radius: 45px;
+  border-top-left-radius: 45px;
+}
+  
+.container1 {
+  display: flex;
+  flex-direction: row;
+  padding: 1% 0 2% 2%;
+  gap: 30%;
+  text-align: center;
+}
+  
+.container1 .box1 {
+  display: flex;
+  flex-direction: row;
+  gap: 5%;
+  align-items: center;
+}
+
+.container1 .text1 {
+  font-size: 27px;
+  color: #fffbf0;
+  font-weight: bold;
+  width: 500px;
+  white-space: nowrap;
+}
+
+.dropdown{
+  margin-left: 40px;
+  border-radius: 25px;
+}
+
+.container1 .box2 {
+  width: 35%;
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  margin-right: 3%;
+}
+  
+button {
+  width: 115px;
+  height: 35px;
+  background-color: #735240;
+  color: #fffbf0;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-right: 1%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+  
+button:hover {
+  background-color: #eee8d2;
+  color: #735240;
+}
+
+.action {
+  color: #fffbf0;
+  text-decoration: none;
+}
+
+.action:hover {
+  color: #735240;
+}
+
+.container2 table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.container2 table tr th {
+  padding: 0.5%;
+  border: 2px solid white;
+  text-align: center;
+  color: #5b4636;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.container2 table tr td {
+  padding-top: 1%;
+  text-align: center;
+  color: white;
+}
+
+.bttn-add {
+  padding: 5px 15px;
+  font-size: 14px; 
+  width: 315px;
+  height: 35px;
+  background-color: #735240;
+  color: #fffbf0;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-right: 1%;
+}
+  
+
+/************************************* Modal ****************************************/
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modalContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #5b4636;
+  box-shadow: 0px 8px 12px rgba(0, 0, 0, 0.3);
+}
+
+.modalContent label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #5b4636;
+}
+
+.modalContent input[type="text"],
+.modalContent input[type="number"],
+.modalContent input[type="file"],
+.modalContent textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+h2 {
+  color: #735240;
+  margin-bottom: 2%;
+  text-align: center;
+}
+  
+input {
+  margin: 1% 0;
+}
+  
+.div-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  margin: 2% 0 2% 0;
+}
+
+
+/************************** Responsive **************************/
+@media screen and (max-width: 780px) {
+  .navLinks {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: #eee8d2;
+    width: 100%;
+    text-align: center;
+  }
+
+  .navLinks li {
+    margin: 10px 0;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .navLinks.active {
+    display: flex;
+  }
+
+  .container1 {
+    gap: 20%;
+  }
+
+  .container2 {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .container2 table {
+    width: 100%;
+    table-layout: auto;
+    font-size: 16px;
+    border-collapse: collapse;
+  }
+  
+  .container2 table tr th,
+  .container2 table tr td {
+    padding: 0.8rem;
+    white-space: nowrap;
+  }
+  
+  .container2 table button {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 14px;
+  }
+
+  .modalContent {
+    top: 25%;
+    left: 35%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  section .rectangle {
+    border-top-right-radius: 25px;
+    border-top-left-radius: 25px;
+  }
+  
+  .container1 {
+    gap: unset;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .container1 .text1 {
+    width: 375px;
+    font-size: 20px;
+  }
+
+  .container1 .box1 {
+    margin-left: 100%
+  }
+
+  .container1 .bttn-add {
+    font-size: 10px;
+    height: 30px;
+  }
+
+  .container2 {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .container2 table {
+    width: 100%;
+    font-size: 14px;
+  }
+  
+  .container2 table tr th,
+  .container2 table tr td {
+    padding: 0.5rem;
+  }
+  
+  .container2 button {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 12px;
+  }
+
+  .modal {
+    width: 99%;
+  }
+
+  .modalContent {
+    top: 45%;
+    left: 50%;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .container1 .box1 {
+    margin-left: 110%
+  }
+}

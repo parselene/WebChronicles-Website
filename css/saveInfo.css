@@ -1,0 +1,139 @@
+body {
+    background-color: #fffbf0; 
+}
+
+h1 {
+    font-family: 'Poppins_Bold';
+    color: #5b4636;
+    font-size: 35px;
+    margin-left: 5%
+}
+
+.edit-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 2%;
+} 
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%; 
+    max-width: 500px; 
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+label {
+    width: 30%; 
+    font-family: 'Poppins_Bold';
+    color: #5b4636;
+    text-align: left;
+}
+
+input {
+    background-color: #f8f4e3;
+    flex-grow: 1; 
+    border: solid #5b4636 2px;
+    border-radius: 10px;
+    padding: 5px;
+    font-family: 'Poppins';
+    width: auto; 
+}
+
+.pfp img {
+    width: 170px;
+    height: auto; 
+    padding: 0;
+}
+
+.icon-container {
+    margin-left: 10px;
+    width: 1em;
+    cursor: pointer;
+}
+
+.hide-icon {
+    display: none;
+}
+
+.icon-container:hover .show-icon {
+    display: none;
+}
+
+.icon-container:hover .hide-icon {
+    display: inline;
+}
+
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+button {
+    font-family: 'Poppins_Bold';
+    color: #eee8d2;
+    padding: 7px;
+    border: none;
+    border-radius: 5px;
+    background-color: #5b4636;
+    max-width: fit-content;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: #c8b1a0;
+    color: #735240;
+}
+
+.bday-note  {
+    align-items: center;
+    justify-content: center;
+    color: red;
+    text-align: justify;
+    font-size: 10px;
+    max-width: 100%;
+}
+
+
+/************************** Responsive **************************/
+@media screen and (max-width: 480px) {
+    .edit-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 0 10px;
+    }
+
+    .form-group {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    label {
+        width: 100%;
+        text-align: left;
+    }
+
+    input {
+        width: 95%;
+    }
+
+    .button-container {
+        justify-content: center;
+    }
+
+    .button-container {
+        justify-content: center;
+    }
+}

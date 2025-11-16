@@ -1,0 +1,71 @@
+body {
+    background-color: #f4f4f4; 
+    margin: 0;
+}
+
+.bookRead {
+    max-width: 70%;
+    margin: 0 auto;
+    background-color: #5b4636;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 7px;
+}
+
+.bookRead h1 {
+    font-size: 1em;
+    text-align: center;
+    color: #f4f4f4;
+}
+.bookRead h3 {
+    font-size: .7em;
+    text-align: center;
+    color: #f4f4f4;
+}
+
+#pdf-render {
+    display: block;
+    max-width: 95%;
+    height: auto;
+    border: 1px solid #ddd;
+    margin: 20px auto;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+button {
+    padding: 5px 5px;
+    font-size: 1em;
+    border: none;
+    border-radius: 5px;
+    background-color: #5b4636;
+    color: #c8b1a0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #c8b1a0;
+    color: #5b4636;
+}
+
+span {
+    font-size: 1em;
+    color: #c8b1a0;
+}
+
+.backbttn{
+    text-decoration: none;
+    color: #5b4636;
+    font-size: 25px;
+    margin: 2% 0 2% 3%;
+
+    .arrow{
+        color: #5b4636;
+    }
+}

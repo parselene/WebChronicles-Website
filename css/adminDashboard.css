@@ -1,0 +1,456 @@
+.page1 {
+  width: 100%;
+  height: 97vh;
+  border: 1px solid #eee8d2;
+  background-color: #fffbf0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins';
+}
+
+/*************************************************** Navbar Styles ***********************************************/
+.navbar {
+  height: 50px;
+  background-color: #eee8d2;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row; 
+}
+
+.navbarContainer1 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 50%;
+  border-bottom: 2px solid #eee8d2;
+}
+
+.navbarContainer2 {
+  width: 50%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-direction: row;
+  padding-right: 3%;
+}
+
+img {
+  margin: 0;
+  width: 55px;
+  height: 100%;
+}
+
+.admindb {
+  color: #5b4636;
+  font-size: 1.3rem;
+  margin-left: 3%;
+  font-weight: bold;
+}
+
+.navLinks {
+  list-style: none;
+  transition: transform 0.3s ease-in-out;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row; 
+  margin-right: 40px;
+}
+
+.navLinks li {
+  margin-left: 20px;
+}
+
+.navLinks a {
+  color: #5b4636;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.navLinks a:hover {
+  color: #fffbf0;
+}
+
+.navLinks a:active {
+  color: #fffbf0;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 25px;
+  background-color: #5b4636;
+  margin: 4px;
+  transition: 0.4s;
+}
+
+
+/*************************************** Admin Dashboard ****************************************/
+section .rectangle {
+  width: 100%;
+  height: 33.5rem;
+  background-color: #c8b1a0;
+  margin-top: 4%;
+  border-top-right-radius: 45px;
+  border-top-left-radius: 45px;
+}
+
+.container1 {
+  display: flex;
+  flex-direction: row;
+  padding: 1% 0 2% 2%;
+}
+
+.container1 .box1 {
+  width: 65%;
+  display: flex;
+  flex-direction: row;
+}
+
+.container1 .text1 {
+  font-size: 27px;
+  color: #fffbf0;
+  font-weight: bold;
+}
+
+.searchBar input {
+  padding: 5px;
+  font-size: 16px;
+  border-style: none;
+  border-radius: 25px;
+  background-color: #fffbf0;
+  width: 150px !important;
+  height: 25px !important;
+}
+
+.searchBar {
+  margin-left: 40px;
+  border-radius: 25px;
+}
+
+.container1 .box2 {
+  width: 35%;
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  margin-right: 3%;
+}
+
+button {
+  width: 110px;
+  height: 35px;
+  background-color: #735240;
+  color: #fffbf0;
+  border: none;
+  border-radius: 25px;
+  margin-right: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button:hover {
+  background-color: #eee8d2;
+  color: #735240;
+}
+
+.container2 {
+  height: 36px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
+.container2 .box1 {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 0.1%;
+}
+
+.container2 .box2 {
+  display: flex;
+  justify-content: end;
+}
+
+.container2 .text1, .text2 {
+  font-size: 18px;
+  font-weight: bold;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 0.5% 0 0 3%;
+  color: #fffbf0;
+  width: 25%;
+}
+
+.container2 .text2 {
+  margin-right: 30%;
+}
+
+
+/*************************************************** Modal ****************************************/
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.modalContent, .modalContentEdit, .details,  .modalContentAdd {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #5b4636;
+  box-shadow: 0px 8px 12px rgba(0, 0, 0, 0.3);
+  width: 40%;
+  max-height: 80%;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+h2 {
+  color: #735240;
+  margin-bottom: 2%;
+  text-align: center;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  margin: 2% 0 2% 0;
+}
+
+
+/************************** Edit *************************/
+.modalContentEdit .rectangle, .modalContentAdd .rectangle {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 50%;
+  margin: 0 25%;
+}
+
+input {
+  margin: 0.5% 0;
+}
+
+.modalContentEdit input[type=text], input[type=date], .modalContentAdd input[type=text], input[type=date] {
+  width: 100%;
+  padding: 5px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+}
+
+input[type=text]:focus {
+  border: 3px solid #555;
+}
+
+.modalContentEdit input[type=file], .modalContentAdd input[type=file] {
+  width: 100%;
+  padding: 3px 0;
+  margin: 8px 0;
+  box-sizing: border-box;
+}
+
+.rectangle .button {
+  text-align: center;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.currentBookImage {
+  display: none;
+  max-width: 100%; height: auto;
+  text-align: center;
+}
+
+#editBookImageUpload {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+
+/************************** Datails *************************/
+.details {
+  width: 30%;
+}
+
+.details p {
+  font-size: large;
+  width: 100%;
+}
+
+.details .box1 {
+  display: flex;
+  justify-content: end;
+}
+
+.details .box3, .details .box4 {
+ text-align: center;
+ margin: 3% 0 3% 0;
+}
+
+.details .box2 {
+  width: 50%;
+  margin: 0 25%;
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover, .close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+
+/************************** Delete *************************/
+#deleteModal .container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+/************************** Device Responsive *************************/
+@media screen and (max-width: 780px) {
+  .navLinks {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: #eee8d2;
+    width: 100%;
+    text-align: center;
+  }
+
+  .navLinks li {
+    margin: 10px 0;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .navLinks.active {
+    display: flex;
+  }
+
+  .container1 {
+    gap: 20%;
+  }
+
+  .searchBar {
+    margin-left: 40px;
+  }
+
+  .container1 .search-btn {
+    width: 100px;
+  }
+
+  .container2 {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .container2 table {
+    width: 100%;
+    table-layout: auto;
+    font-size: 16px;
+    border-collapse: collapse;
+  }
+  
+  .container2 table tr th,
+  .container2 table tr td {
+    padding: 0.8rem;
+    white-space: nowrap;
+  }
+  
+  .container2 table button {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 14px;
+  }
+
+  .modalContent {
+    top: 25%;
+    left: 35%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  section .rectangle {
+    border-top-right-radius: 25px;
+    border-top-left-radius: 25px;
+  }
+
+  .container1 .text1 {
+    width: 375px;
+    font-size: 20px;
+  }
+
+  .container2 {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .container2 table {
+    width: 100%;
+    font-size: 14px;
+  }
+  
+  .container2 table tr th,
+  .container2 table tr td {
+    padding: 0.5rem;
+  }
+  
+  .container2 button {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 12px;
+  }
+
+  .searchBar {
+    margin-top: 1%;
+    margin-left: 50px;
+  }
+
+  .searchBar input {
+    width: 100px !important;
+    height: 20px !important;
+  }
+
+  .modal {
+    width: 99%;
+  }
+
+  .modalContent {
+    top: 45%;
+    left: 50%;
+  }
+}

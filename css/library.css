@@ -1,0 +1,139 @@
+.page1, .page3Footer {
+  width: 100%;
+  height: 100vh;
+  background-color: #fffbf0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/************************** Library **************************/
+.yourLibrary {
+  font-size: 30px;
+  color: #5b4636;
+  font-weight: 600;
+  padding: 2% 0 2% 5%;
+}
+
+.book {
+  width: 70px;
+  height: 120px;
+  padding-top: 15%;
+}
+
+.arrow {
+  color: #fffbf0;
+  font-size: 2rem;
+  padding-top: 30%;
+}
+
+.rectangle1 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+.border {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.box {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  width: 250px;
+  height: 200px;
+  background-color: #b5a090;
+  border-radius: 10%;
+}
+
+.text {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #5b4636;
+}
+
+.rectangle2 {
+  margin-top: 2rem;
+  text-align: center;
+  flex-wrap: nowrap;
+}
+
+.border {
+  text-align: center;
+}
+
+.box2 {
+  width: 76%;
+  height: 200px;
+  background-color: #b5a090;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-left: 12%;
+  border-radius: 25px;
+}
+
+.book2 {
+  width: 70px;
+  height: 120px;
+  margin-left: 3%;
+}
+
+.arrow2 {
+  color: #fffbf0;
+  font-size: 2rem;
+  margin-left: 5%;
+}
+
+.library .rectangle1 .recent a {
+  text-decoration: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.rectangle2 img {
+  align-items: center;
+}
+
+
+/************************** Responsive **************************/
+@media screen and (max-width: 1280px) {
+  .rectangle1 {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media screen and (max-width: 860px) {
+  .box2 {
+    width: 90%;
+    margin-left: 5%;
+  }
+
+  .arrow2 {
+    margin-left: 1.5%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .box2 {
+    overflow-x: auto;
+  }
+  .book2 {
+    width: 70px;
+    height: 100px;
+    margin-left: 3%;
+  }
+}

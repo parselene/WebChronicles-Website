@@ -1,0 +1,329 @@
+* {
+  font-family: 'Poppins';
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar Styles */
+.navbar {
+  height: 50px;
+  background-color: #eee8d2;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  flex-wrap: wrap;
+}
+
+.navbarContainer1 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 70px;
+}
+
+.navbarContainer2 {
+  width: 50%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-direction: row;
+  padding-right: 5%;
+  flex-wrap: wrap;
+}
+
+img {
+  margin: 0;
+  width: 55px;
+  height: 100%;
+}
+
+.searchBar input {
+  padding: 5px;
+  font-size: 16px;
+  border-style: none;
+  border-radius: 15px;
+}
+
+.searchBar {
+  margin-left: 40px;
+}
+
+.navLinks {
+  list-style: none;
+  transition: transform 0.3s ease-in-out;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row; 
+  margin-right: 40px;
+}
+
+.navLinks li {
+  margin-left: 20px;
+}
+
+.navLinks a {
+  color: #5b4636;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.hamburger {
+  cursor: pointer;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 24px;
+  display: flex;
+}
+
+.hamburger .bar {
+  height: 3px;
+  width: 25px;
+  background-color: #5b4636;
+}
+
+
+/**************************************** Modal ****************************************/
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 5;
+  left: 490px;
+  top: -30px;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  padding-top: 60px;
+}
+
+.modalContent {
+  background-color: #fefefe;
+  margin: 5% 525px;
+  width: 100%;
+  max-width: 350px;
+  border-radius: 8px;
+  height: 450px;
+  border: 2px solid #735240;
+  border-radius: 25px;
+}
+
+.userName {
+  font-size: 25px;
+  color:  #f2ede8;
+  padding: 20px 100px 0 15px;
+}
+
+.userProfile {
+  width: 60px;
+  height: 60px;
+  padding: 12px 0 15px 15px;
+}
+
+.modal .container1 {
+  margin: 0 20px 0 0;
+  width: 100%;
+  height: 90px;
+  background-color: #735240;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border-radius: 25px;
+}
+
+.edit, .logOut, .settings, .nav-functions {
+  list-style-type: none;
+  padding-top: 10px;
+  display: flex;
+  border: 2px solid #f2ede8;
+  height: 60px;
+  width: 99%;
+}
+
+.edit a, .logOut a, .dropdown-toggle, .nav-functions a {
+  color: #735240;
+  text-decoration: none;
+  padding: 15px 20px;
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  width: 99%;
+}
+
+.settings li {
+  position: relative;
+}
+
+.nav-functions {
+  display: none;
+}
+
+.dropdownMenu {
+  display: none;
+  position: absolute;
+  background-color: white;
+  list-style-type: none;
+  top: 100%;
+  left: 0;
+  min-width: 160px;
+  z-index: 1;
+  width: 100%;
+  padding: 11px 30px;
+  height: 48px;
+}
+
+.darkMode  {
+  margin-left: 15px;
+  font-size: 15px;
+  color: #735240;
+  text-decoration: none;
+  text-align: center;
+}
+
+.arrow {
+  margin-left: 5px;
+}
+
+.arrow .up {
+  transform: rotate(180deg);
+}
+
+.show {
+  display: block;
+}
+
+body {
+  background-color: #fffbf0;
+  color: #735240;
+  font-size: 25px;
+}
+
+.toggle-container {
+  display: flex;
+  gap: 115px;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+  margin-top: 10px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #c8b1a0;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #5b4636;
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+
+/*************************************************** Dark Mode ****************************************/
+body.dark-mode {
+  background-color: #000;
+}
+
+.navbar.dark-mode {
+  background-color: #2f2f30;
+}
+
+
+/*************************************************** Responsive ****************************************/
+@media screen and (max-width: 1280px) {
+  .modal {
+    top: -10px;
+    left: 100px;
+  }
+}
+
+@media screen and (max-width: 880px) {
+  .modal {
+    top: -5px;
+  }
+
+  .modalContent {
+    margin-left: 300px
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .searchBar {
+    margin-left: 30px;
+  }
+
+  .navLinks {
+    margin-right: 20px;
+  }
+  
+  .navLinks li {
+    margin-left: 12px;
+  }
+  
+  .modalContent {
+    margin-left: 300px
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .modal {
+    top: 15px;
+    left: 50px;
+  }
+  
+  .modalContent {
+    height: 625px;
+    margin-left: 1px;
+  }
+  
+  .navLinks {
+    display: none;
+  }
+
+  .nav-functions {
+    display: block;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .modal {
+    left: 20px;
+  }
+
+  .searchBar {
+    margin-left: 10px;
+  }
+}

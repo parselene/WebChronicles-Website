@@ -1,0 +1,198 @@
+.page1 {
+  background-color: #000;
+}
+
+h1, h2, h4, a, p, label, span, .text {
+  color: white !important;
+}
+
+.rectangle, .citation-popup {
+  background-color: #2f2f30;
+}
+
+i {
+  color: white;
+}
+
+input, select {
+  background-color: #424344 !important;
+  color: white;
+}
+
+
+/******************** Navbar & Footer ********************/
+.navbar, .footer {
+  background-color: #2f2f30 !important;
+}
+
+.navLinks a, .conDocu a, .document a,
+.edit a, .logOut a, .dropdown-toggle,
+.nav-functions a, .darkMode {
+  color: white !important;
+}
+
+.hamburger .bar {
+  background-color: white !important;
+}
+
+.C {
+  color: #000 !important;
+}
+
+.modalContent {
+  background-color: #000 !important;
+  border: 2px solid #2f2f30 !important;
+}
+
+.modal .container1 {
+  background-color: #2f2f30 !important;
+}
+
+.edit, .logOut, .settings, .nav-functions {
+  border: 2px solid #2f2f30 !important;
+}
+
+.dropdownMenu {
+  background-color: #000 !important;
+}
+
+
+/******************** Edit Account ********************/
+button {
+  background-color: #2f2f30;
+  color: white !important;
+}
+
+button:hover {
+  background-color: #4c4c4f;
+  color: white;
+}
+
+
+/******************** Home Page ********************/
+.book-item .title, .book-item .author {
+  color: white;
+}
+
+.books-container::-webkit-scrollbar-thumb {
+  background-color: white !important;
+}
+
+.books-container::-webkit-scrollbar-track {
+  background-color: #424344 !important;
+}
+
+
+/******************** Book Details ********************/
+.button, .buttonReview,
+.read, .leave-review-btn, .btn, .bttn {
+  border: 1px solid white;
+}
+
+.button:hover, .buttonReview:hover, .bttn:hover,
+.leave-review-btn:hover, .btn:hover, .read:hover {
+  background-color: #4c4c4f;
+}
+
+.btn, .leave-review-btn {
+  background-color: #000;
+}
+
+
+/******************** Library ********************/
+.yourLibrary {
+  color: white;
+}
+
+.box, .box2 {
+  background-color: #424344;
+}
+
+
+/******************** Chapters ********************/
+.chapter-item a.title {
+  border: 2px solid white;
+}
+
+.chapter-list a:visited {
+  color: #424344 !important;
+  border: solid 2px #424344;
+  text-decoration: none;
+}
+
+.title:hover {
+  background-color: #4c4c4f;
+}
+
+
+/******************** Read ********************/
+.bookRead {
+  background-color: #2f2f30;
+}
+
+
+/******************** Review Modal ********************/
+.modal-dialog {
+  background-color: #2f2f30;
+  border: 2px solid white;
+}
+
+.modal-header {
+  background-color: #4c4c4f;
+  color: white;
+  border-bottom: 2px solid #7c7a78;
+}
+
+
+/******************** Category ********************/
+.quick-filter {
+  background-color: #2f2f30;
+}
+
+.quick-filter h6 {
+  color: white;
+}
+
+.filter-items select {
+  border: 5px solid #424344;
+  background-color: #2f2f30 !important;
+  color: white;
+}
+
+.filter-items select:hover {
+  background-color: #4c4c4f !important;
+  border-color: #000;
+}
+
+.filter-button, #clear-button {
+  background-color: #4c4c4f !important;
+}
+
+.filter-button:hover, #clear-button:hover {
+  background-color: #7c7a78 !important;
+}
+
+
+/******************** Citation ********************/
+.search-button, .cite-button {
+  background-color: #2f2f30;
+  color: white;
+}
+
+.popup-button {
+  background-color: #424344;
+  color: white;
+}
+
+.cite-button:hover, .search-button:hover, .popup-button:hover {
+  background-color: #4c4c4f;
+}
+
+.citation-popup {
+  border: 3px solid #7c7a78;
+}
+
+.form-group input, select {
+  background-color: #424344;
+  border: 3px solid #7c7a78;
+}

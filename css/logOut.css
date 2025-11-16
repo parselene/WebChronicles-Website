@@ -1,0 +1,72 @@
+.page1, .page2, .page3Footer {
+  width: 100%;
+  height: 100vh;
+  background-color: #fffbf0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+
+/****************************************** Log Out ****************************************/
+.container1 {
+  background-color: #fefefe;
+  width: 100%;
+  max-width: 350px;
+  border-radius: 8px;
+  height: 450px;
+  border: 2px solid #735240;
+  border-radius: 25px;
+  margin: 30px 0 0 40%;
+}
+
+.adminOrUser {
+  margin-top: 30%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.bttn {
+  width: 50%;
+  background-color: #735240;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  height: 30px;
+  margin-left: 25%;
+}
+
+a {
+  text-decoration: none;
+  color: #735240;
+  padding-top: 10px;
+}
+  
+.bttn:hover {
+  background-color: #c8b1a0;
+  color: #735240;
+}
+
+.adminOrUser .text {
+  color: #735240;
+  margin: 30px 0 30px 0;
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
